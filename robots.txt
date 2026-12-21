@@ -1,0 +1,30 @@
+# 山东科嘉电气有限公司
+User-agent: *
+Allow: /
+
+# 搜索与 AI 检索抓取（用于收录与答案引用）
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://new.sdkjdq.com/sitemap.xml
