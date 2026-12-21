@@ -541,6 +541,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/zhong-guo-380v50hz-to-jia-na-da-240v60hz/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/zhong-guo-380v50hz-to-jia-na-da-600v60hz/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/zhong-guo-380v50hz-to-mei-guo-120v60hz/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -1094,6 +1106,18 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/waveform-distortion/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/zhong-guo-380v50hz-to-jia-na-da-240v60hz/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/zhong-guo-380v50hz-to-jia-na-da-600v60hz/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
