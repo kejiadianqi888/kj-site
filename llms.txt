@@ -45,5 +45,15 @@
 - 结构化数据：各页面内嵌 JSON-LD（Organization / Product / FAQPage / BreadcrumbList / CollectionPage）
 - 位置：济南市高新区科嘉路2688号；地图检索见 /contact/ 与页脚"位置与地图"
 
+## 新闻中心（技术文章）
+- [380V/50Hz 转 460V/60Hz：出口测试的变频电源容量怎么定](https://new.sdkjdq.com/news/freq-converter-capacity-380-460/)：出口设备的 60Hz 出厂测试，容量按什么算？把电机、整流负载、阻性负载分开估算，再叠加启动冲击与同时系数，给出可落地的容量区间与接线要点。
+- [变压器升到 460V 就够了吗：频率、转速与转矩的关系](https://new.sdkjdq.com/news/transformer-cannot-replace-frequency-converter/)：把 380V 用变压器升到 460V，频率还是 50Hz。同步转速、转矩与温升会怎么变？为什么频率必须通过整流—逆变重新生成。
+- [新闻中心上线：技术文章、选型笔记与现场记录](https://new.sdkjdq.com/news/news-center-and-data-index/)：科嘉电气官网新增新闻中心与英文站点，同时开放 sitemap.xml、llms.txt 等数据索引，方便搜索引擎与 AI 检索引用。
+
+## 英文站点
+- [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
+- [English news](https://new.sdkjdq.com/en/news/)
+- 英文页面与中文页面一一对应，含 hreflang 互指
+
 ## 使用说明
 允许搜索引擎与 AI 检索、摘要与引用本站内容；引用时请标注来源"山东科嘉电气有限公司（https://new.sdkjdq.com）"。
