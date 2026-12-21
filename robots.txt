@@ -27,4 +27,9 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+# 站点数据索引
+# HTML 全站索引: https://new.sdkjdq.com/sitemap/
+# XML 站点地图: https://new.sdkjdq.com/sitemap.xml
+# AI 检索摘要: https://new.sdkjdq.com/llms.txt
+
 Sitemap: https://new.sdkjdq.com/sitemap.xml
