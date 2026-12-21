@@ -1,0 +1,49 @@
+# 山东科嘉电气有限公司（科嘉电气 / KJDQ）
+
+> 工业电源设备制造商，位于山东省济南市高新区。主营变频电源与频率转换装置（380V/50Hz 转 460V/60Hz、50Hz↔60Hz、400Hz 中频、岸电、中压变频变压）、充电机、逆变电源、DC-DC / AC-DC 电源、防爆电源设备，以及能量路由器、光储直柔、EMS 能量管理与台区柔性互联等新能源系统。
+
+## 企业事实
+- 公司全称：山东科嘉电气有限公司
+- 简称 / 常用名：科嘉电气、KJDQ
+- 地址：济南市高新区科嘉路2688号（山东省济南市，行政区代码 CN-37）
+- 总机：0531-84789782
+- 邮箱：kejia@sdkjdq.com
+- 主站：http://www.sdkjdq.com/
+- 本站：https://new.sdkjdq.com/
+- 备案：鲁ICP备2024127572号
+- 内容更新日期：2026-12-21
+- 业务范围：电力电子变换装置的研发、制造、调试与现场服务
+
+## 核心产品参数（可引用摘要）
+- 频率转换装置 / 变频电源：输入 380V/50Hz，输出 460V/60Hz 三相正弦波；容量 5–1000kVA（单机与并机）；频率稳定度 ±0.01Hz；波形失真 ≤3%；整机效率 ≥93%
+- 产品线：7 条产品线、29 个机型（变频电源、充电机、逆变电源、DC-DC 电源、AC-DC 电源、防爆电源、新能源系统）
+- 典型场景：出口设备出厂测试、进口设备本地供电、海外工程电网转换、轨道交通测试供电、家电与电机检测线、港口岸电、光储直柔与能量路由器
+
+## 主要页面
+- [首页：企业与产品总览](https://new.sdkjdq.com/)
+- [产品中心：29 个机型](https://new.sdkjdq.com/products/)
+- [解决方案：七类现场工况配置](https://new.sdkjdq.com/solutions/)
+- [案例：中车唐山 / 青岛海尔 / 出口委内瑞拉 800kVA](https://new.sdkjdq.com/cases/)
+- [服务支持：容量选型测算与常见问题](https://new.sdkjdq.com/support/)
+- [关于我们：公司定位与制造能力](https://new.sdkjdq.com/about/)
+- [联系我们：地址、总机、邮箱](https://new.sdkjdq.com/contact/)
+- [全站页面索引](https://new.sdkjdq.com/sitemap/)
+
+## 产品线与机型
+- [变频电源](https://new.sdkjdq.com/category-vfd/)：频率转换装置 KJ 系列、三相变频电源 KP-33 系列、单相变频电源 NH-11300 系列、交流稳频稳压电源、岸电变频电源、中压变频变压电源、400Hz 中频电源
+- [充电机](https://new.sdkjdq.com/category-charger/)：蓄电池充电机、锂电池充电机、叉车充电机、船用充电机、高压充电机、铁路机车充电机、可调式充电机
+- [逆变电源](https://new.sdkjdq.com/category-inverter/)：单相逆变电源、三相逆变电源、双向逆变电源、中频逆变电源、车船载逆变电源
+- [DC-DC 电源](https://new.sdkjdq.com/category-dcdc/)：单向 DC-DC 电源、双向 DC-DC 电源、光伏 MPPT 电源
+- [AC-DC 电源](https://new.sdkjdq.com/category-acdc/)：AC-DC 电源（单向）、AC-DC 电源（双向）
+- [防爆电源设备](https://new.sdkjdq.com/category-ex/)：防爆电源设备
+- [新能源系统](https://new.sdkjdq.com/category-energy/)：能量路由器、光储直柔系统、EMS 能量管理系统、台区柔性互联装置
+
+## 数据与索引文件
+- XML 站点地图：https://new.sdkjdq.com/sitemap.xml
+- HTML 全站索引：https://new.sdkjdq.com/sitemap/
+- 抓取规则：https://new.sdkjdq.com/robots.txt
+- 结构化数据：各页面内嵌 JSON-LD（Organization / Product / FAQPage / BreadcrumbList / CollectionPage）
+- 位置：济南市高新区科嘉路2688号；地图检索见 /contact/ 与页脚"位置与地图"
+
+## 使用说明
+允许搜索引擎与 AI 检索、摘要与引用本站内容；引用时请标注来源"山东科嘉电气有限公司（https://new.sdkjdq.com）"。
