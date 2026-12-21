@@ -47,9 +47,26 @@
 - 位置：济南市高新区科嘉路2688号；地图检索见 /contact/ 与页脚"位置与地图"
 
 ## 新闻中心（技术文章）
+- [380V50Hz转440V60Hz：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/380v-50hz-to-440v-60hz/)：围绕「380V50Hz转440V60Hz」讲清三件事：380V/50Hz 转 440V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 15 kVA 为例）。
+- [380V50Hz转460V60Hz：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/380v-50hz-to-460v-60hz/)：围绕「380V50Hz转460V60Hz」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 800 kVA 为例）。
+- [400Hz中频电源：这项参数到底影响什么](https://new.sdkjdq.com/news/400hz-medium-frequency/)：围绕「400Hz中频电源」讲清三件事：380V/50Hz 转 200V/400Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
+- [50Hz转60Hz：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/50hz-to-60hz/)：围绕「50Hz转60Hz」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
+- [60Hz电源报价：影响报价与交期的几项条件](https://new.sdkjdq.com/news/60hz-supply-quotation/)：围绕「60Hz电源报价」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 100 kVA 为例）。
+- [60Hz转50Hz：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/60hz-to-50hz/)：围绕「60Hz转50Hz」讲清三件事：460V/60Hz 转 380V/50Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 20 kVA 为例）。
+- [变频电源容量怎么算：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/converter-capacity-calculation/)：围绕「变频电源容量怎么算」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 200 kVA 为例）。
+- [变频电源效率：这项参数到底影响什么](https://new.sdkjdq.com/news/converter-efficiency/)：围绕「变频电源效率」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
+- [变频电源厂家：影响报价与交期的几项条件](https://new.sdkjdq.com/news/converter-manufacturer/)：围绕「变频电源厂家」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
+- [变频电源价格：影响报价与交期的几项条件](https://new.sdkjdq.com/news/converter-price/)：围绕「变频电源价格」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
+- [变频电源选型：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/converter-selection/)：围绕「变频电源选型」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
+- [变频电源和变频器的区别：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/converter-vs-vfd/)：围绕「变频电源和变频器的区别」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
+- [变频电源定制：影响报价与交期的几项条件](https://new.sdkjdq.com/news/custom-converter/)：围绕「变频电源定制」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
+- [出口设备60Hz测试电源：现场配置与验收清单](https://new.sdkjdq.com/news/export-equipment-60hz-testing/)：围绕「出口设备60Hz测试电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 500 kVA 为例）。
 - [380V/50Hz 转 460V/60Hz：出口测试的变频电源容量怎么定](https://new.sdkjdq.com/news/freq-converter-capacity-380-460/)：出口设备的 60Hz 出厂测试，容量按什么算？把电机、整流负载、阻性负载分开估算，再叠加启动冲击与同时系数，给出可落地的容量区间与接线要点。
-- [变压器升到 460V 就够了吗：频率、转速与转矩的关系](https://new.sdkjdq.com/news/transformer-cannot-replace-frequency-converter/)：把 380V 用变压器升到 460V，频率还是 50Hz。同步转速、转矩与温升会怎么变？为什么频率必须通过整流—逆变重新生成。
+- [变频电源频率稳定度：这项参数到底影响什么](https://new.sdkjdq.com/news/frequency-stability/)：围绕「变频电源频率稳定度」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
+- [进口设备在国内50Hz电网使用：现场配置与验收清单](https://new.sdkjdq.com/news/imported-equipment-50hz-grid/)：围绕「进口设备在国内50Hz电网使用」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
+- [实验室60Hz测试电源：现场配置与验收清单](https://new.sdkjdq.com/news/lab-60hz-supply/)：围绕「实验室60Hz测试电源」讲清三件事：220V/50Hz 转 110V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 30 kVA 为例）。
 - [新闻中心上线：技术文章、选型笔记与现场记录](https://new.sdkjdq.com/news/news-center-and-data-index/)：科嘉电气官网新增新闻中心与英文站点，同时开放 sitemap.xml、llms.txt 等数据索引，方便搜索引擎与 AI 检索引用。
+- [船用岸电60Hz电源：现场配置与验收清单](https://new.sdkjdq.com/news/shore-power-60hz/)：围绕「船用岸电60Hz电源」讲清三件事：380V/50Hz 转 440V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
