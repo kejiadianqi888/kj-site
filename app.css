@@ -247,9 +247,21 @@
   .f-col h4{font-size:12px;font-family:var(--mono);letter-spacing:.16em;color:#93a7b4;margin-bottom:12px;font-weight:400}
   .f-col a{display:block;padding:4px 0;color:#7d919e}
   .f-col a:hover{color:#cfdae1}
+  .f-index{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;padding:26px 0 24px;border-bottom:1px solid rgba(255,255,255,.09)}
+  .f-index h4{font-size:11.5px;font-family:var(--mono);letter-spacing:.16em;color:#8ea3b0;margin-bottom:10px;font-weight:400}
+  .f-index h4 em{font-style:normal;color:#4f6673;letter-spacing:.1em}
+  .f-index a{display:block;padding:3px 0;color:#7d919e;font-size:12.5px;line-height:1.6}
+  .f-index a:hover{color:#cfdae1}
+  .f-index .tag{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:#4f6673;margin-left:6px}
   .f-bottom{display:flex;justify-content:space-between;gap:16px;padding-top:18px;flex-wrap:wrap;font-size:11.5px;color:#5f7683}
   .f-bottom .mono{letter-spacing:.08em}
 
+
+  .idx-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin:12px 0 26px;padding:0}
+  .idx-list li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
+  .idx-list li a{color:var(--ink);font-size:13.5px}
+  .idx-list li a:hover{color:var(--blue)}
+  .idx-list li code{font-family:var(--mono);font-size:10.5px;color:#93a7b4}
   .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
   .empty{padding:60px 0;color:var(--muted);font-size:14px}
@@ -271,6 +283,7 @@
     .sol .who{grid-column:2}
     .sol > div:last-child{grid-column:2}
     .f-grid{grid-template-columns:1fr 1fr}
+    .f-index{grid-template-columns:1fr 1fr}
   }
   @media(max-width:700px){
     .hero-stats{grid-template-columns:1fr 1fr;border-top:0}
@@ -285,6 +298,8 @@
     .page-hero .big-idx{display:none}
     .about-facts{grid-template-columns:1fr}
     .f-grid{grid-template-columns:1fr}
+    .f-index{grid-template-columns:1fr}
+    .idx-list{grid-template-columns:1fr}
     th,td{padding:10px 12px;font-size:13px}
     td:first-child{width:38%}
   }
