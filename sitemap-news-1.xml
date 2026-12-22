@@ -277,6 +277,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/bian-pin-wen-ya-dian-yuan-wen-ya-wen-pin/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/bian-pin-wen-ya-dian-yuan-zhi-chi-ding-zhi/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -404,6 +410,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/chu-kou-nan-mei-she-bei-yong-60HZ-zhuan-50HZ-san-xiang-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/chu-kou-she-bei-pei-tao-yong-30kVA-san-xiang-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -565,6 +577,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/da-gong-lv-bian-pin-dian-yuan-kang-chong-ji-neng-li-qiang/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/da-gong-lv-bian-pin-dian-yuan-shu-chu-jing-du-gao/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -625,6 +643,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/di-xie-bo-bian-pin-dian-yuan-chang-jia-zhi-gong/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/di-xie-bo-shi-zhen-bian-pin-wen-ya-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -668,6 +692,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/dian-ji-qu-dong-qi-ce-shi-bian-pin-dian-yuan-ru-he-xuan-xing/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/dian-ji-qu-dong-qi-ce-shi-da-gong-lv-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -758,6 +788,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/e-li-te-li-ya-400v50hz-to-fa-shu-bo-li-ni-xi-ya-220v60hz/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/fei-ji-415v50hz-to-hai-di-220v60hz/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -889,6 +925,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/gong-chang-pei-dian-gai-zao-yong-dan-xiang-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/gong-ye-gong-dian-pin-lv-zhuan-huan-qi/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -991,7 +1033,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/ji-nei-ya-380v50hz-to-fei-lv-bin-220v60hz/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/ji-xie-chu-kou-bian-pin-bian-ya-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/jia-dian-ce-shi-pin-lv-zhuan-huan-qi/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1052,6 +1106,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/jie-neng-gao-xiao-san-xiang-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/jin-kou-bei-mei-she-bei-jiao-liu-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1190,6 +1250,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/ke-jia-dian-qi-30kVA-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/ke-jia-dian-qi-ba-xi-380V60HZ-zhuan-a-gen-ting-380V50HZ-da-gong-lv-bian-pin-dian/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1345,6 +1411,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/mei-guo-460V60HZ-zhuan-han-guo-380V50HZ200kVA-da-gong-lv-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/mei-guo-480V60HZ-zhuan-ao-da-li-ya-400V50HZ-pin-lv-zhuan-huan-qi-jia-ge/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -1406,6 +1478,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/mo-ni-han-guo-dian-wang-yong-bian-pin-bian-ya-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/mo-ni-mei-guo-dian-wang-yong-100kVA-san-xiang-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1513,6 +1591,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/pin-lv-zhuan-huan-qi-wen-ya-wen-pin/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/pin-lv-zhuan-huan-qi-xiang-ying-su-du-kuai/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -1604,6 +1688,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/san-xiang-si-xian-shu-chu-bian-pin-wen-ya-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/san-xiang-si-xian-shu-chu-san-xiang-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1825,6 +1915,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/shan-dong-ke-jia-dian-qi-dan-xiang-bian-pin-dian-yuan-bao-hu-gong-neng-qi-quan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/shan-dong-ke-jia-dian-qi-dian-yuan-ce-shi-xi-tong-yong-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -1939,6 +2035,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/news/shan-dong-ke-jia-dian-qi-san-xiang-bian-pin-bian-ya-dian-yuan-ding-zhi-dian-ya/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/news/shan-dong-ke-jia-dian-qi-san-xiang-cheng-kong-bian-pin-dian-yuan-yuan-tou-chang-/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -1952,6 +2054,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/shan-dong-ke-jia-dian-qi-shou-hou-wei-xiu-ce-shi-yong-san-xiang-bian-pin-dian-yu/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/shan-dong-ke-jia-dian-qi-tiao-pin-diao-ya-dian-yuan-chi-xu-wen-ding-yun-xing/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2096,6 +2204,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/shi-yan-shi-gai-zao-yong-san-xiang-bian-pin-dian-yuan-jia-ge/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/shi-yan-shi-gong-dian-yong-san-xiang-wen-pin-wen-ya-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2288,6 +2402,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/news/yi-liao-qi-xie-gong-dian-yong-pin-lv-zhuan-huan-qi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/news/yi-qi-yi-biao-ce-shi-yong-da-gong-lv-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3787,6 +3907,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/en/news/bian-pin-wen-ya-dian-yuan-wen-ya-wen-pin/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/en/news/bian-pin-wen-ya-dian-yuan-zhi-chi-ding-zhi/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -3914,6 +4040,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/chu-kou-nan-mei-she-bei-yong-60HZ-zhuan-50HZ-san-xiang-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/chu-kou-she-bei-pei-tao-yong-30kVA-san-xiang-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4075,6 +4207,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/en/news/da-gong-lv-bian-pin-dian-yuan-kang-chong-ji-neng-li-qiang/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/en/news/da-gong-lv-bian-pin-dian-yuan-shu-chu-jing-du-gao/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -4135,6 +4273,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/en/news/di-xie-bo-bian-pin-dian-yuan-chang-jia-zhi-gong/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/en/news/di-xie-bo-shi-zhen-bian-pin-wen-ya-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -4178,6 +4322,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/dian-ji-qu-dong-qi-ce-shi-bian-pin-dian-yuan-ru-he-xuan-xing/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/dian-ji-qu-dong-qi-ce-shi-da-gong-lv-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4268,6 +4418,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/e-li-te-li-ya-400v50hz-to-fa-shu-bo-li-ni-xi-ya-220v60hz/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/fei-ji-415v50hz-to-hai-di-220v60hz/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4399,6 +4555,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/en/news/gong-chang-pei-dian-gai-zao-yong-dan-xiang-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/en/news/gong-ye-gong-dian-pin-lv-zhuan-huan-qi/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -4501,7 +4663,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/en/news/ji-nei-ya-380v50hz-to-fei-lv-bin-220v60hz/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/en/news/ji-xie-chu-kou-bian-pin-bian-ya-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/jia-dian-ce-shi-pin-lv-zhuan-huan-qi/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4562,6 +4736,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/jie-neng-gao-xiao-san-xiang-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/jin-kou-bei-mei-she-bei-jiao-liu-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4700,6 +4880,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/ke-jia-dian-qi-30kVA-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/ke-jia-dian-qi-ba-xi-380V60HZ-zhuan-a-gen-ting-380V50HZ-da-gong-lv-bian-pin-dian/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4855,6 +5041,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/en/news/mei-guo-460V60HZ-zhuan-han-guo-380V50HZ200kVA-da-gong-lv-bian-pin-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/en/news/mei-guo-480V60HZ-zhuan-ao-da-li-ya-400V50HZ-pin-lv-zhuan-huan-qi-jia-ge/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -4916,6 +5108,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/mo-ni-han-guo-dian-wang-yong-bian-pin-bian-ya-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/mo-ni-mei-guo-dian-wang-yong-100kVA-san-xiang-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -5023,6 +5221,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/en/news/pin-lv-zhuan-huan-qi-wen-ya-wen-pin/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/en/news/pin-lv-zhuan-huan-qi-xiang-ying-su-du-kuai/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -5114,6 +5318,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/san-xiang-si-xian-shu-chu-bian-pin-wen-ya-dian-yuan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/san-xiang-si-xian-shu-chu-san-xiang-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -5335,6 +5545,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/en/news/shan-dong-ke-jia-dian-qi-dan-xiang-bian-pin-dian-yuan-bao-hu-gong-neng-qi-quan/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/en/news/shan-dong-ke-jia-dian-qi-dian-yuan-ce-shi-xi-tong-yong-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -5449,6 +5665,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://new.sdkjdq.com/en/news/shan-dong-ke-jia-dian-qi-san-xiang-bian-pin-bian-ya-dian-yuan-ding-zhi-dian-ya/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://new.sdkjdq.com/en/news/shan-dong-ke-jia-dian-qi-san-xiang-cheng-kong-bian-pin-dian-yuan-yuan-tou-chang-/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -5462,6 +5684,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/shan-dong-ke-jia-dian-qi-shou-hou-wei-xiu-ce-shi-yong-san-xiang-bian-pin-dian-yu/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/shan-dong-ke-jia-dian-qi-tiao-pin-diao-ya-dian-yuan-chi-xu-wen-ding-yun-xing/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -5606,6 +5834,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/shi-yan-shi-gai-zao-yong-san-xiang-bian-pin-dian-yuan-jia-ge/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/shi-yan-shi-gong-dian-yong-san-xiang-wen-pin-wen-ya-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -5798,6 +6032,12 @@
   </url>
   <url>
     <loc>https://new.sdkjdq.com/en/news/yi-liao-qi-xie-gong-dian-yong-pin-lv-zhuan-huan-qi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://new.sdkjdq.com/en/news/yi-qi-yi-biao-ce-shi-yong-da-gong-lv-bian-pin-dian-yuan/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
