@@ -1,7 +1,7 @@
 # ai.txt — 山东科嘉电气有限公司
 # 站点：https://new.sdkjdq.com（科嘉电气官网）
 # 主题：变频电源、充电机、逆变电源、DC-DC/AC-DC 电源、防爆电源与新能源系统的整站技术内容
-# 更新：2026-12-24
+# 更新：2026-12-25
 
 User-agent: *
 Allow: /
@@ -38,4 +38,4 @@ Allow: /
 Sitemap: https://new.sdkjdq.com/sitemap.xml
 LLMs: https://new.sdkjdq.com/llms.txt
 GEO: https://new.sdkjdq.com/geo.json
-Pages: 2780
+Pages: 2820
