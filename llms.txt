@@ -58,6 +58,7 @@
 - [阿鲁巴220V60HZ转阿塞拜疆380V50HZ频率转换电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/a-lu-ba-220v60hz-to-a-sai-bai-jiang-380v50hz/)：围绕「阿鲁巴220V60HZ转阿塞拜疆380V50HZ频率转换电源」讲清三件事：220V/60Hz 转 380V/50Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 - [埃斯瓦蒂尼400V50HZ转北马里亚纳群岛220V60HZ变频稳压电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ai-si-wa-di-ni-400v50hz-to-bei-ma-li-ya-na-qun-dao-220v60hz/)：围绕「埃斯瓦蒂尼400V50HZ转北马里亚纳群岛220V60HZ变频稳压电源」讲清三件事：400V/50Hz 转 220V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 - [安防设备测试60HZ转50HZ变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/an-fang-she-bei-ce-shi-60HZ-zhuan-50HZ-bian-pin-dian-yuan/)：围绕「安防设备测试60HZ转50HZ变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 800 kVA 为例）。
+- [安防设备测试用频率转换器：现场配置与验收清单](https://new.sdkjdq.com/news/an-fang-she-bei-ce-shi-yong-pin-lv-zhuan-huan-qi/)：围绕「安防设备测试用频率转换器」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 500 kVA 为例）。
 - [巴布亚新几内亚415V50HZ转沙特阿拉伯380V60HZ三相变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ba-bu-ya-xin-ji-nei-ya-415v50hz-to-sha-te-a-la-bo-380v60hz/)：围绕「巴布亚新几内亚415V50HZ转沙特阿拉伯380V60HZ三相变频电源」讲清三件事：415V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 - [巴哈马240V60HZ转捷克400V50HZ程控变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ba-ha-ma-240v60hz-to-jie-ke-400v50hz/)：围绕「巴哈马240V60HZ转捷克400V50HZ程控变频电源」讲清三件事：240V/60Hz 转 400V/50Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 100 kVA 为例）。
 - [巴西127V60HZ转毛里塔尼亚380V50HZ交流变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ba-xi-127v60hz-to-mao-li-ta-ni-ya-380v50hz/)：围绕「巴西127V60HZ转毛里塔尼亚380V50HZ交流变频电源」讲清三件事：127V/60Hz 转 380V/50Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 15 kVA 为例）。
@@ -66,7 +67,6 @@
 - [白俄罗斯380V50HZ转美国240V60HZ稳频稳压电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/bai-e-luo-si-380v50hz-to-mei-guo-240v60hz/)：围绕「白俄罗斯380V50HZ转美国240V60HZ稳频稳压电源」讲清三件事：380V/50Hz 转 240V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 800 kVA 为例）。
 - [保护功能齐全变频电源：这项参数到底影响什么](https://new.sdkjdq.com/news/bao-hu-gong-neng-qi-quan-bian-pin-dian-yuan/)：围绕「保护功能齐全变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 - [变频变压电源纯正弦波输出：这项参数到底影响什么](https://new.sdkjdq.com/news/bian-pin-bian-ya-dian-yuan-chun-zheng-xian-bo-shu-chu/)：围绕「变频变压电源纯正弦波输出」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
-- [变频变压电源带载能力强：这项参数到底影响什么](https://new.sdkjdq.com/news/bian-pin-bian-ya-dian-yuan-dai-zai-neng-li-qiang/)：围绕「变频变压电源带载能力强」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
