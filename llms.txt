@@ -59,14 +59,14 @@
 - [变频电源采购注意事项：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/bian-pin-dian-yuan-cai-gou-zhu-yi-shi-xiang/)：围绕「变频电源采购注意事项」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
 - [变频电源柜定制功率：影响报价与交期的几项条件](https://new.sdkjdq.com/news/bian-pin-dian-yuan-gui-ding-zhi-gong-lv/)：围绕「变频电源柜定制功率」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 15 kVA 为例）。
 - [变频电源和稳压器有什么区别：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/bian-pin-dian-yuan-he-wen-ya-qi-you-shen-me-qu-bie/)：围绕「变频电源和稳压器有什么区别」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
+- [变频电源交期快：影响报价与交期的几项条件](https://new.sdkjdq.com/news/bian-pin-dian-yuan-jiao-qi-kuai/)：围绕「变频电源交期快」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 30 kVA 为例）。
 - [变频器测试频率转换器：现场配置与验收清单](https://new.sdkjdq.com/news/bian-pin-qi-ce-shi-pin-lv-zhuan-huan-qi/)：围绕「变频器测试频率转换器」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 - [产品老化测试变频变压电源：现场配置与验收清单](https://new.sdkjdq.com/news/chan-pin-lao-hua-ce-shi-bian-pin-bian-ya-dian-yuan/)：围绕「产品老化测试变频变压电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
 - [产品认证测试大功率变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/chan-pin-ren-zheng-ce-shi-da-gong-lv-bian-pin-dian-yuan/)：围绕「产品认证测试大功率变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 - [产品认证测试用50HZ转60HZ三相变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/chan-pin-ren-zheng-ce-shi-yong-50HZ-zhuan-60HZ-san-xiang-bian-pin-dian-yuan/)：围绕「产品认证测试用50HZ转60HZ三相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
 - [产品认证测试用频率转换器：现场配置与验收清单](https://new.sdkjdq.com/news/chan-pin-ren-zheng-ce-shi-yong-pin-lv-zhuan-huan-qi/)：围绕「产品认证测试用频率转换器」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 100 kVA 为例）。
 - [程控变频电源和变频器有什么区别：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/cheng-kong-bian-pin-dian-yuan-he-bian-pin-qi-you-shen-me-qu-bie/)：围绕「程控变频电源和变频器有什么区别」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
-- [程控变频电源怎么接线：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/cheng-kong-bian-pin-dian-yuan-zen-me-jie-xian/)：围绕「程控变频电源怎么接线」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
-- [充电桩测试频率转换器：现场配置与验收清单](https://new.sdkjdq.com/news/chong-dian-zhuang-ce-shi-pin-lv-zhuan-huan-qi/)：围绕「充电桩测试频率转换器」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 800 kVA 为例）。
+- [程控变频电源价格报价：影响报价与交期的几项条件](https://new.sdkjdq.com/news/cheng-kong-bian-pin-dian-yuan-jia-ge-bao-jia/)：围绕「程控变频电源价格报价」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 15 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
