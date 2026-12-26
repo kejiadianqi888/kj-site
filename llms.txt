@@ -50,6 +50,7 @@
 - [10kVA变频变压电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/10kVA-bian-pin-bian-ya-dian-yuan/)：围绕「10kVA变频变压电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 200 kVA 为例）。
 - [10kVA低谐波变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/10kVA-di-xie-bo-bian-pin-dian-yuan/)：围绕「10kVA低谐波变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 50 kVA 为例）。
 - [10kVA试验变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/10kVA-shi-yan-bian-pin-dian-yuan/)：围绕「10kVA试验变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
+- [15kVA三相纯正弦波变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/15kVA-san-xiang-chun-zheng-xian-bo-bian-pin-dian-yuan/)：围绕「15kVA三相纯正弦波变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 20 kVA 为例）。
 - [380V50HZ转480V60HZ变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/380V50HZ-zhuan-480V60HZ-bian-pin-dian-yuan/)：围绕「380V50HZ转480V60HZ变频电源」讲清三件事：380V/50Hz 转 480V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 500 kVA 为例）。
 - [3kVA单相变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/3kVA-dan-xiang-bian-pin-dian-yuan/)：围绕「3kVA单相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 50 kVA 为例）。
 - [500kVA试验变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/500kVA-shi-yan-bian-pin-dian-yuan/)：围绕「500kVA试验变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
@@ -66,7 +67,6 @@
 - [变频变压电源定制功率：影响报价与交期的几项条件](https://new.sdkjdq.com/news/bian-pin-bian-ya-dian-yuan-ding-zhi-gong-lv/)：围绕「变频变压电源定制功率」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 20 kVA 为例）。
 - [变频变压电源选型注意事项：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/bian-pin-bian-ya-dian-yuan-xuan-xing-zhu-yi-shi-xiang/)：围绕「变频变压电源选型注意事项」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 200 kVA 为例）。
 - [变频电机测试用变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/bian-pin-dian-ji-ce-shi-yong-bian-pin-dian-yuan/)：围绕「变频电机测试用变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
-- [变频电源厂家哪家好：影响报价与交期的几项条件](https://new.sdkjdq.com/news/bian-pin-dian-yuan-chang-jia-na-jia-hao/)：围绕「变频电源厂家哪家好」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
