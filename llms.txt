@@ -52,21 +52,21 @@
 - [变频电源厂家哪家好：影响报价与交期的几项条件](https://new.sdkjdq.com/news/bian-pin-dian-yuan-chang-jia-na-jia-hao/)：围绕「变频电源厂家哪家好」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 - [出口北美设备交流变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/chu-kou-bei-mei-she-bei-jiao-liu-bian-pin-dian-yuan/)：围绕「出口北美设备交流变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 - [电机驱动器测试用60HZ转50HZ三相变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/dian-ji-qu-dong-qi-ce-shi-yong-60HZ-zhuan-50HZ-san-xiang-bian-pin-dian-yuan/)：围绕「电机驱动器测试用60HZ转50HZ三相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
+- [电机驱动器测试用大功率变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/dian-ji-qu-dong-qi-ce-shi-yong-da-gong-lv-bian-pin-dian-yuan/)：围绕「电机驱动器测试用大功率变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 15 kVA 为例）。
+- [电子产品测试用50kVA三相变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/dian-zi-chan-pin-ce-shi-yong-50kVA-san-xiang-bian-pin-dian-yuan/)：围绕「电子产品测试用50kVA三相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
+- [风机测试变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/feng-ji-ce-shi-bian-pin-dian-yuan/)：围绕「风机测试变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
+- [工厂配电改造用什么变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/gong-chang-pei-dian-gai-zao-yong-shen-me-bian-pin-dian-yuan/)：围绕「工厂配电改造用什么变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
+- [加工中心三相变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/jia-gong-zhong-xin-san-xiang-bian-pin-dian-yuan/)：围绕「加工中心三相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 20 kVA 为例）。
 - [加工中心用工业变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/jia-gong-zhong-xin-yong-gong-ye-bian-pin-dian-yuan/)：围绕「加工中心用工业变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
 - [津巴布韦380V50HZ转哥伦比亚220V60HZ工业变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/jin-ba-bu-wei-380v50hz-to-ge-lun-bi-ya-220v60hz/)：围绕「津巴布韦380V50HZ转哥伦比亚220V60HZ工业变频电源」讲清三件事：380V/50Hz 转 220V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
+- [进口设备供电用三相变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/jin-kou-she-bei-gong-dian-yong-san-xiang-bian-pin-dian-yuan/)：围绕「进口设备供电用三相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 50 kVA 为例）。
+- [精密仪器供电用纯正弦波变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/jing-mi-yi-qi-gong-dian-yong-chun-zheng-xian-bo-bian-pin-dian-yuan/)：围绕「精密仪器供电用纯正弦波变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 800 kVA 为例）。
 - [科嘉电气隔离变频电源纯正弦波输出：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/ke-jia-dian-qi-ge-li-bian-pin-dian-yuan-chun-zheng-xian-bo-shu-chu/)：围绕「科嘉电气隔离变频电源纯正弦波输出」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 500 kVA 为例）。
 - [库拉索220V60HZ转亚美尼亚380V50HZ交流变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ku-la-suo-220v60hz-to-ya-mei-ni-ya-380v50hz/)：围绕「库拉索220V60HZ转亚美尼亚380V50HZ交流变频电源」讲清三件事：220V/60Hz 转 380V/50Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
 - [老旧设备改造用大功率三相变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/lao-jiu-she-bei-gai-zao-yong-da-gong-lv-san-xiang-bian-pin-dian-yuan/)：围绕「老旧设备改造用大功率三相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
+- [卢森堡400V50HZ转秘鲁220V60HZ程控变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/lu-sen-bao-400v50hz-to-bi-lu-220v60hz/)：围绕「卢森堡400V50HZ转秘鲁220V60HZ程控变频电源」讲清三件事：400V/50Hz 转 220V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
+- [马达加斯加380V50HZ转日本100V60HZ大功率变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ma-da-jia-si-jia-380v50hz-to-ri-ben-100v60hz/)：围绕「马达加斯加380V50HZ转日本100V60HZ大功率变频电源」讲清三件事：380V/50Hz 转 100V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 15 kVA 为例）。
 - [孟加拉国380V50HZ转秘鲁220V60HZ稳频稳压电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/meng-jia-la-guo-380v50hz-to-bi-lu-220v60hz/)：围绕「孟加拉国380V50HZ转秘鲁220V60HZ稳频稳压电源」讲清三件事：380V/50Hz 转 220V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
-- [墨西哥220V60HZ转西班牙400V50HZ变频变压电源价格：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/mo-xi-ge-220V60HZ-zhuan-xi-ban-ya-400V50HZ-bian-pin-bian-ya-dian-yuan-jia-ge/)：围绕「墨西哥220V60HZ转西班牙400V50HZ变频变压电源价格」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
-- [三相稳频稳压电源厂家供应：影响报价与交期的几项条件](https://new.sdkjdq.com/news/san-xiang-wen-pin-wen-ya-dian-yuan-chang-jia-gong-ying/)：围绕「三相稳频稳压电源厂家供应」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
-- [山东科嘉电气柜式变频电源带载能力强：影响报价与交期的几项条件](https://new.sdkjdq.com/news/shan-dong-ke-jia-dian-qi-gui-shi-bian-pin-dian-yuan-dai-zai-neng-li-qiang/)：围绕「山东科嘉电气柜式变频电源带载能力强」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 100 kVA 为例）。
-- [山东科嘉电气精密仪器供电用三相变频电源：影响报价与交期的几项条件](https://new.sdkjdq.com/news/shan-dong-ke-jia-dian-qi-jing-mi-yi-qi-gong-dian-yong-san-xiang-bian-pin-dian-yu/)：围绕「山东科嘉电气精密仪器供电用三相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 20 kVA 为例）。
-- [山东三相稳频稳压电源价格报价：影响报价与交期的几项条件](https://new.sdkjdq.com/news/shan-dong-san-xiang-wen-pin-wen-ya-dian-yuan-jia-ge-bao-jia/)：围绕「山东三相稳频稳压电源价格报价」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
-- [试验变频电源定制流程：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/shi-yan-bian-pin-dian-yuan-ding-zhi-liu-cheng/)：围绕「试验变频电源定制流程」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 200 kVA 为例）。
-- [为什么美国用60HZ：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/wei-shen-me-mei-guo-yong-60HZ/)：围绕「为什么美国用60HZ」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
-- [仪器仪表测试用交流变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/yi-qi-yi-biao-ce-shi-yong-jiao-liu-bian-pin-dian-yuan/)：围绕「仪器仪表测试用交流变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 30 kVA 为例）。
-- [照明设备测试交流变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/zhao-ming-she-bei-ce-shi-jiao-liu-bian-pin-dian-yuan/)：围绕「照明设备测试交流变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 500 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
