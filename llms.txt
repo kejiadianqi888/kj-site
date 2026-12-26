@@ -63,10 +63,10 @@
 - [安道尔400V50HZ转安提瓜和巴布达230V60HZ变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/an-dao-er-400v50hz-to-an-ti-gua-he-ba-bu-da-230v60hz/)：围绕「安道尔400V50HZ转安提瓜和巴布达230V60HZ变频电源」讲清三件事：400V/50Hz 转 230V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
 - [安防设备测试变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/an-fang-she-bei-ce-shi-bian-pin-dian-yuan/)：围绕「安防设备测试变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 50 kVA 为例）。
 - [安防设备测试大功率变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/an-fang-she-bei-ce-shi-da-gong-lv-bian-pin-dian-yuan/)：围绕「安防设备测试大功率变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 20 kVA 为例）。
+- [安防设备测试频率转换器：现场配置与验收清单](https://new.sdkjdq.com/news/an-fang-she-bei-ce-shi-pin-lv-zhuan-huan-qi/)：围绕「安防设备测试频率转换器」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 500 kVA 为例）。
 - [安防设备测试用变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/an-fang-she-bei-ce-shi-yong-bian-pin-dian-yuan/)：围绕「安防设备测试用变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 15 kVA 为例）。
 - [安防设备测试用三相变频电源：现场配置与验收清单](https://new.sdkjdq.com/news/an-fang-she-bei-ce-shi-yong-san-xiang-bian-pin-dian-yuan/)：围绕「安防设备测试用三相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 50 kVA 为例）。
 - [奥地利400V50HZ转海地220V60HZ变频稳压电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ao-di-li-400v50hz-to-hai-di-220v60hz/)：围绕「奥地利400V50HZ转海地220V60HZ变频稳压电源」讲清三件事：400V/50Hz 转 220V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
-- [巴基斯坦400V50HZ转巴西220V60HZ交流变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ba-ji-si-tan-400v50hz-to-ba-xi-220v60hz/)：围绕「巴基斯坦400V50HZ转巴西220V60HZ交流变频电源」讲清三件事：400V/50Hz 转 220V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 100 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
