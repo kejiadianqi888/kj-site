@@ -61,12 +61,12 @@
 - [480V60HZ转50HZ模拟电网电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/480V60HZ-zhuan-50HZ-mo-ni-dian-wang-dian-yuan/)：围绕「480V60HZ转50HZ模拟电网电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 15 kVA 为例）。
 - [50kVA模拟海外电网电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/50kVA-mo-ni-hai-wai-dian-wang-dian-yuan/)：围绕「50kVA模拟海外电网电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 800 kVA 为例）。
 - [50kVA三相稳频稳压电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/50kVA-san-xiang-wen-pin-wen-ya-dian-yuan/)：围绕「50kVA三相稳频稳压电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
+- [60HZ设备能在50HZ下工作吗：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/60HZ-she-bei-neng-zai-50HZ-xia-gong-zuo-ma/)：围绕「60HZ设备能在50HZ下工作吗」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
 - [60HZ转50HZ变频电源工作原理：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/60HZ-zhuan-50HZ-bian-pin-dian-yuan-gong-zuo-yuan-li/)：围绕「60HZ转50HZ变频电源工作原理」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 500 kVA 为例）。
 - [80kVA电机试验电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/80kVA-dian-ji-shi-yan-dian-yuan/)：围绕「80kVA电机试验电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
 - [80kVA调频调压电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/80kVA-tiao-pin-diao-ya-dian-yuan/)：围绕「80kVA调频调压电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 50 kVA 为例）。
 - [阿根廷380V50HZ转巴西380V60HZ100kVA三相变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/a-gen-ting-380V50HZ-zhuan-ba-xi-380V60HZ100kVA-san-xiang-bian-pin-dian-yuan/)：围绕「阿根廷380V50HZ转巴西380V60HZ100kVA三相变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 50 kVA 为例）。
 - [埃塞俄比亚380V50HZ转韩国220V60HZ稳频稳压电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ai-sai-e-bi-ya-380v50hz-to-han-guo-220v60hz/)：围绕「埃塞俄比亚380V50HZ转韩国220V60HZ稳频稳压电源」讲清三件事：380V/50Hz 转 220V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 800 kVA 为例）。
-- [埃斯瓦蒂尼400V50HZ转波多黎各240V60HZ频率转换电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/ai-si-wa-di-ni-400v50hz-to-bo-duo-li-ge-240v60hz/)：围绕「埃斯瓦蒂尼400V50HZ转波多黎各240V60HZ频率转换电源」讲清三件事：400V/50Hz 转 240V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
