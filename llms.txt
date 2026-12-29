@@ -63,10 +63,10 @@
 - [秘鲁220V60HZ转冰岛400V50HZ工业变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/bi-lu-220v60hz-to-bing-dao-400v50hz/)：围绕「秘鲁220V60HZ转冰岛400V50HZ工业变频电源」讲清三件事：220V/60Hz 转 400V/50Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 20 kVA 为例）。
 - [秘鲁220V60HZ转摩洛哥380V50HZ变频变压电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/bi-lu-220v60hz-to-mo-luo-ge-380v50hz/)：围绕「秘鲁220V60HZ转摩洛哥380V50HZ变频变压电源」讲清三件事：220V/60Hz 转 380V/50Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 200 kVA 为例）。
 - [变频变压电源定制流程：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/bian-pin-bian-ya-dian-yuan-ding-zhi-liu-cheng/)：围绕「变频变压电源定制流程」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 15 kVA 为例）。
+- [变频变压电源如何实现调频调压：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/bian-pin-bian-ya-dian-yuan-ru-he-shi-xian-tiao-pin-diao-ya/)：围绕「变频变压电源如何实现调频调压」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 - [变频器测试变频电源如何选型：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/bian-pin-qi-ce-shi-bian-pin-dian-yuan-ru-he-xuan-xing/)：围绕「变频器测试变频电源如何选型」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
 - [波兰400V50HZ转巴西380V60HZ大功率变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/bo-lan-400v50hz-to-ba-xi-380v60hz/)：围绕「波兰400V50HZ转巴西380V60HZ大功率变频电源」讲清三件事：400V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 30 kVA 为例）。
 - [产品老化测试频率变换器：现场配置与验收清单](https://new.sdkjdq.com/news/chan-pin-lao-hua-ce-shi-pin-lv-bian-huan-qi/)：围绕「产品老化测试频率变换器」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
-- [产品老化测试用韩国220V60HZ转中国220V50HZ变频电源：从频率差到容量的判断顺序](https://new.sdkjdq.com/news/chan-pin-lao-hua-ce-shi-yong-han-guo-220V60HZ-zhuan-zhong-guo-220V50HZ-bian-pin-/)：围绕「产品老化测试用韩国220V60HZ转中国220V50HZ变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 75 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
