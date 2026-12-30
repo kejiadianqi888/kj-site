@@ -55,6 +55,7 @@
 - [1000Hz中频变频电源：这项参数到底影响什么](https://new.sdkjdq.com/news/1000hzzhongpinbianpindianyuan/)：围绕「1000Hz中频变频电源」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 500 kVA 为例）。
 - [100kVA程控变频电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/100kVA-cheng-kong-bian-pin-dian-yuan/)：围绕「100kVA程控变频电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 800 kVA 为例）。
 - [10kVA调频稳压电源：一套可以直接套用的估算方法](https://new.sdkjdq.com/news/10kVA-tiao-pin-wen-ya-dian-yuan/)：围绕「10kVA调频稳压电源」讲清三件事：380V/50Hz 转 460V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
+- [1200Hz静变电源：这项参数到底影响什么](https://new.sdkjdq.com/news/1200hzjingbiandianyuan/)：围绕「1200Hz静变电源」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
 - [1200Hz特种频率电源：这项参数到底影响什么](https://new.sdkjdq.com/news/1200hztezhongpinlvdianyuan/)：围绕「1200Hz特种频率电源」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 - [1200Hz特种频率电源 45kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/1200hztezhongpinlvdianyuan-45kva/)：围绕「1200Hz特种频率电源 45kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 - [1200Hz特种频率电源 90kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/1200hztezhongpinlvdianyuan-90kva/)：围绕「1200Hz特种频率电源 90kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
@@ -66,7 +67,6 @@
 - [150Hz到2000Hz可调变频电源 5kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/150hzdao2000hzkediaobianpindianyuan-5kva/)：围绕「150Hz到2000Hz可调变频电源 5kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 - [150Hz特种频率电源 15kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/150hztezhongpinlvdianyuan-15kva/)：围绕「150Hz特种频率电源 15kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 - [150Hz特种频率电源 180kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/150hztezhongpinlvdianyuan-180kva/)：围绕「150Hz特种频率电源 180kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 50 kVA 为例）。
-- [150Hz特种频率电源 250kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/150hztezhongpinlvdianyuan-250kva/)：围绕「150Hz特种频率电源 250kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
