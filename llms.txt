@@ -50,6 +50,7 @@
 - [1000Hz航空地面电源：这项参数到底影响什么](https://new.sdkjdq.com/news/1000hzhangkongdimiandianyuan/)：围绕「1000Hz航空地面电源」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 - [1000Hz静变电源：这项参数到底影响什么](https://new.sdkjdq.com/news/1000hzjingbiandianyuan/)：围绕「1000Hz静变电源」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
 - [1000Hz特种频率电源：这项参数到底影响什么](https://new.sdkjdq.com/news/1000hztezhongpinlvdianyuan/)：围绕「1000Hz特种频率电源」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
+- [1000Hz特种频率电源 60kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/1000hztezhongpinlvdianyuan-60kva/)：围绕「1000Hz特种频率电源 60kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 1000 kVA 为例）。
 - [1000Hz特种频率电源 90kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/1000hztezhongpinlvdianyuan-90kva/)：围绕「1000Hz特种频率电源 90kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
 - [1000Hz特种频率电源价格：这项参数到底影响什么](https://new.sdkjdq.com/news/1000hztezhongpinlvdianyuanjiage/)：围绕「1000Hz特种频率电源价格」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 150 kVA 为例）。
 - [1000Hz特种频率电源怎么选型：这项参数到底影响什么](https://new.sdkjdq.com/news/1000hztezhongpinlvdianyuanzenmexuanxing/)：围绕「1000Hz特种频率电源怎么选型」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 300 kVA 为例）。
@@ -66,7 +67,6 @@
 - [150Hz到2000Hz可调变频电源 30kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/150hzdao2000hzkediaobianpindianyuan-30kva/)：围绕「150Hz到2000Hz可调变频电源 30kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 20 kVA 为例）。
 - [150Hz到2000Hz可调变频电源 45kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/150hzdao2000hzkediaobianpindianyuan-45kva/)：围绕「150Hz到2000Hz可调变频电源 45kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 - [150Hz到2000Hz可调变频电源 60kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/150hzdao2000hzkediaobianpindianyuan-60kva/)：围绕「150Hz到2000Hz可调变频电源 60kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 30 kVA 为例）。
-- [150Hz到2000Hz可调变频电源 90kVA：这项参数到底影响什么](https://new.sdkjdq.com/news/150hzdao2000hzkediaobianpindianyuan-90kva/)：围绕「150Hz到2000Hz可调变频电源 90kVA」讲清三件事：380V/50Hz 转 380V/60Hz 时频率差带来的运行变化、按负载类型估算容量的顺序，以及接线与验收要看的关键数据（以 10 kVA 为例）。
 
 ## 英文站点
 - [English home](https://new.sdkjdq.com/en/)：产品线 29 个机型的英文参数页
